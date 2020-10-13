@@ -9,6 +9,6 @@ I felt that the old 2D map had a bottom floor that was much too large for two-to
 # 10/12/2020 Creating the Level Greybox
 While creating the level for my Greybox I encountered a variety of problems. One was that my level was initially too small for the player to properly navigate through. I resolved this simply by making it wider. Another challenge was that the level was having trouble compiling, but I resolved this by using the non-Github copy of the compiler. I also encountered the question of whether to use platforms or an elevator (called platform in game, but it is a moving elevator) to move between the levels. I settled on using the elevator, because the platforms would feel to cramped and elevators felt more fun to me in game. Fun is the most important factor when creating a level
 # 10/12/2020 Video Walkthrough
-Click the thumbnail to view the video.
 [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=JdQQswMk2n8)](https://youtu.be/JdQQswMk2n8)
-I created a video walkthrough of my Quake map. It is linked above. I explain some of my design decisions in the video. My level is close quarters and confusing, but the flow should help to guide the players through the level and between the two floors.
+* Click the thumbnail to view the video.
+* I created a video walkthrough of my Quake map. It is linked above. I explain some of my design decisions in the video. My level is close quarters and feels scary, but the flow should help to guide the players through the level and between the two floors.
