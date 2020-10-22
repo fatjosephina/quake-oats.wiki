@@ -38,3 +38,10 @@ Some positive points which players noticed:
 * The weapon choices were good
 * The small nature of the map was good
 * The circular pattern of the bottom of the map was good
+# 10/22/2020 Changing the Map Based on Feedback
+I changed my map quite a bit based off the feedback I received. Here is what I did:
+* Made another elevator and separated the elevators
+* Added trap doors in top level to go downwards
+* Made the level much larger and spaced out geometry
+* Fixed the staircase issue
+* Made the grenade launcher more difficult to access
