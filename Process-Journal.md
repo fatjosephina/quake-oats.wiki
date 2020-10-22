@@ -53,3 +53,5 @@ Before pictures:
 After pictures:
 ![OublietteIt5](https://user-images.githubusercontent.com/55261891/96835795-ab87d880-1409-11eb-8ba4-a3ad9159746f.png)
 ![OublietteIt6](https://user-images.githubusercontent.com/55261891/96835801-ad519c00-1409-11eb-8753-a102c34e71c1.png)
+# 10/22/2020 Adding Architectural Details
+Since my level has a dungeon/torture theme, I added architectural details which reflected this. This includes spikes at the end of platforms, prison bars, and water in the corridor part of the level. These changes also contribute to the gameplay. For example, the prison bars allow the player to see the grenade launcher and know that it exists. I added clip textures along the bars so that the player does not get stuck on them. These changes only affected the bottom floor of the level.
