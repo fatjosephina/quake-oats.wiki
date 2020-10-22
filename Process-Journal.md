@@ -45,3 +45,7 @@ I changed my map quite a bit based off the feedback I received. Here is what I d
 * Made the level much larger and spaced out geometry
 * Fixed the staircase issue
 * Made the grenade launcher more difficult to access
+
+Before pictures:
+![OublietteIt3](https://user-images.githubusercontent.com/55261891/96835585-682d6a00-1409-11eb-9a7f-1c86d4f7ef0a.png)
+![OublietteIt4](https://user-images.githubusercontent.com/55261891/96835594-6a8fc400-1409-11eb-8150-7457a298813a.png)
