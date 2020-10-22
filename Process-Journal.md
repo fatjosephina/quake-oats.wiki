@@ -22,3 +22,17 @@ During testing, I could never get the map's textures to work in the compiler. Th
 # 10/21/2020 Playtest feedback
 Today I playtested my level in multiplayer alongside several other players. The other players then evaluated the level using a survey I created on Microsoft Forms. There were 11 questions in total, which included questions such as "Please rank your overall enjoyment of the map," "How difficult was it to learn the map layout? (Low ranking = difficult, high ranking = easy)," "Did you spawn in relative safety or immediately die? (Low ranking = safety, high ranking = immediately die)," and "
 How was the balance between the top level and bottom level? Did it feel fair when trying to move between the two, or was it unfair? (Low ranking = unfair, high ranking = fair)." I have created a visualization of these four variables.
+![line-graph](https://user-images.githubusercontent.com/55261891/96807870-3dc5b780-13dd-11eb-9334-a0f9a94862f3.png)
+Some negative points that many of the playtesters (including myself) noticed:
+* The grenade launcher was overpowered and could be used to camp the elevator easily
+* The staircase was blocky and required too much jumping
+* The spaces are too small and it is too easy to hit the architecture when walking around
+* The two levels should have more interconnectivity
+The top floor in particular also incited a wide variety of responses:
+* The top floor was smaller, therefore easier to learn, and therefore more fun
+* The top floor was easy to camp once you were up therebecause there was only one way up
+* The top floor was easy to get stuck in and have a hard time finding other players
+Some positive points which players noticed:
+* The weapon choices were good
+* The small nature of the map was good
+* The circular pattern of the bottom of the map was good
