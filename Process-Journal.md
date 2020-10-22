@@ -28,10 +28,12 @@ Some negative points that many of the playtesters (including myself) noticed:
 * The staircase was blocky and required too much jumping
 * The spaces are too small and it is too easy to hit the architecture when walking around
 * The two levels should have more interconnectivity
+
 The top floor in particular also incited a wide variety of responses:
 * The top floor was smaller, therefore easier to learn, and therefore more fun
 * The top floor was easy to camp once you were up therebecause there was only one way up
 * The top floor was easy to get stuck in and have a hard time finding other players
+
 Some positive points which players noticed:
 * The weapon choices were good
 * The small nature of the map was good
