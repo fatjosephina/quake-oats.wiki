@@ -31,7 +31,7 @@ Some negative points that many of the playtesters (including myself) noticed:
 
 The top floor in particular also incited a wide variety of responses:
 * The top floor was smaller, therefore easier to learn, and therefore more fun
-* The top floor was easy to camp once you were up therebecause there was only one way up
+* The top floor was easy to camp once you were up there because there was only one way up
 * The top floor was easy to get stuck in and have a hard time finding other players
 
 Some positive points which players noticed:
