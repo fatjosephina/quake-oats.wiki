@@ -44,8 +44,12 @@ I changed my map quite a bit based off the feedback I received. Here is what I d
 * Added trap doors in top level to go downwards
 * Made the level much larger and spaced out geometry
 * Fixed the staircase issue
-* Made the grenade launcher more difficult to access
+* Made the grenade launcher more difficult to access by hiding it in a maze
 
 Before pictures:
 ![OublietteIt3](https://user-images.githubusercontent.com/55261891/96835585-682d6a00-1409-11eb-9a7f-1c86d4f7ef0a.png)
 ![OublietteIt4](https://user-images.githubusercontent.com/55261891/96835594-6a8fc400-1409-11eb-8150-7457a298813a.png)
+
+After pictures:
+![OublietteIt5](https://user-images.githubusercontent.com/55261891/96835795-ab87d880-1409-11eb-8ba4-a3ad9159746f.png)
+![OublietteIt6](https://user-images.githubusercontent.com/55261891/96835801-ad519c00-1409-11eb-8753-a102c34e71c1.png)
