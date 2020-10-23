@@ -62,3 +62,26 @@ Before picture:
 After picture:
 ![TheOubliette7](https://user-images.githubusercontent.com/55261891/96857411-940a1900-1424-11eb-8e96-152f138af095.png)
 # 10/22/2020 Second Round of Playtesting Feedback
+We did a second round of playtesting after I changed my map and another group took the survey. Here are the results.
+![2line-graph](https://user-images.githubusercontent.com/55261891/96948405-3371ef00-14ab-11eb-876a-99bbb2b9b4d0.png)
+The results for the 1st and 4th questions improved, while the 2nd and 3rd questions went down. However, all the players who had played the previous version of my level seemed to enjoy this one more.
+This was the only complaint which most players mentioned:
+* The stairs in the sewer area were a little awkward (I plan to fix this by turning them in a different direction instead of making them jut out, and also by adding a wall to stop the player from falling off of the platform that they lead into)
+
+Other negative feedback by other players included:
+* Add some armor pickups (I will do this)
+* Some hallways could still be opened up a bit more (I plan to open up the maze a little more as well as part of the upper level)
+* The lone trapdoor in the upper area was too small (I will expand it)
+* The weapon which required traversing trap doors to get was not the most useful weapon (Whether or not I will change this depends on further testing, I feel that the other guns may not present enough of an incentive to traverse the maze)
+* Players sometimes spawned facing the wall (I will fix this)
+
+Other things that I noticed:
+* It was easy to get killed at spawn in one of the spawns (I will rotate the spawn so it is not so out in the open)
+* The elevators were not properly aligned (I will fix this)
+* The area with the teleporter was a little awkward (I will fix this)
+
+Some positive feedback:
+* The maze with the grenade launcher and teleporter was fun to navigate
+* The sewers were also a favorite spot for many people
+* This plays better than the previous iteration
+* The architectural details were neat
