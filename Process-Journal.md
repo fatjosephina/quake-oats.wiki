@@ -85,3 +85,5 @@ Some positive feedback:
 * The sewers were also a favorite spot for many people
 * This plays better than the previous iteration
 * The architectural details were neat
+# 10/24/2020 Texturing and Lighting
+I textured and lit the level. I was trying to go for a "Dark Ages" effect with a light modernized undertone. Lighting was difficult, but I think that I ended up with some decent lighting throughout the level which is not too bright or too dark. The following screenshot shows the sewer, which is the darkest region of the level. I wanted it to feel the darkest as it is a sort of backway, it is the physically lowest point in the level, and to go with the sewer theme. The three exits are meant to shine light into the sewer, and make the player want to head towards the exits. The mood is dark, but the shining light should give hope to the players.
