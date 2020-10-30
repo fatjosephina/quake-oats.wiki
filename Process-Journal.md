@@ -13,9 +13,9 @@ I felt that the old 2D map had a bottom floor that was much too large for two-to
 # 10/12/2020 Creating the Level Greybox
 While creating the level for my Greybox I encountered a variety of problems. One was that my level was initially too small for the player to properly navigate through. I resolved this simply by making it wider. Another challenge was that the level was having trouble compiling, but I resolved this by using the non-Github copy of the compiler. I also encountered the question of whether to use platforms or an elevator (called platform in game, but it is a moving elevator) to move between the levels. I settled on using the elevator, because the platforms would feel to cramped and elevators felt more fun to me in game. Fun is the most important factor when creating a level.
 # 10/12/2020 Video Walkthrough
-* [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=JdQQswMk2n8)](https://youtu.be/JdQQswMk2n8)
-* Click the thumbnail to view the video.
-* I created a video walkthrough of my Quake map. It is linked above. I explain some of my design decisions in the video. My level is close quarters and feels scary, but the flow should help to guide the players through the level and between the two floors.
+[![YouTube thumbnail](https://user-images.githubusercontent.com/55261891/97744111-afc08f80-1ab4-11eb-8676-ff1a022ce666.png)](https://youtu.be/JdQQswMk2n8)
+Click the thumbnail to view the video.
+I created a video walkthrough of my Quake map. It is linked above. I explain some of my design decisions in the video. My level is close quarters and feels scary, but the flow should help to guide the players through the level and between the two floors.
 # 10/17/2020 Getting the Map Textures to Work
 During testing, I could never get the map's textures to work in the compiler. They would show up in a black-and-white checkerboard pattern. This and the lighting in my level caused some issues when playtesting in multiplayer as well. Thanks to help from @xaGe from the Quake Mapping Discord, I was able to get the textures to finally work, although they are a bit blurry. However, since these are not the final textures I have to decided to deal with this problem later. My issue was with the path type when I uploaded the texture. I could've sworn that I chose absolute, but instead I chose another option which was completely useless when compiling the map.
 ![image](https://user-images.githubusercontent.com/55261891/96359045-b07c1d80-10d3-11eb-902a-73b41a275ef8.png)
